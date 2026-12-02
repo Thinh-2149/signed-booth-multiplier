@@ -1,0 +1,11 @@
+{
+  "slug": "signed-booth-multiplier",
+  "title": "Signed Booth Multiplier",
+  "columns": [
+    "Round",
+    "A (5 bits)",
+    "Q",
+    "Q−1"
+  ],
+  "sampleCount": 4
+}
